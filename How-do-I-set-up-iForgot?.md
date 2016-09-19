@@ -13,7 +13,7 @@ Here are some projects you'll need to set up first. iForgot uses the EdData API 
 * [Docker](https://www.docker.com/products/docker) *Not really required, but highly recommended*
 
 
-## Steps
+## Setup
 
 First thing, acquire the iForgot source: `git clone https://github.com/psd401/iForgot.git`
 
